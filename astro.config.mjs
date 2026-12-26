@@ -5,6 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://boda-david-y-silvia-2027.vercel.app',
   vite: {
     plugins: [tailwindcss()]
   }
